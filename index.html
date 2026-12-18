@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRT Online Shopping</title>
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <h1>Welcome to GRTX Online Shopping!</h1>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <span>Cart: <strong id="cart-count">0</strong></span>
+    </nav>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Featured Products</h2>
+      <article>
+        <h3>Wireless Headphones</h3>
+        <p>$59.99</p>
+        <button type="button" class="add-to-cart" data-name="Wireless Headphones">Add to Cart</button>
+      </article>
+      <article>
+        <h3>Smart Watch</h3>
+        <p>$129.99</p>
+        <button type="button" class="add-to-cart" data-name="Smart Watch">Add to Cart</button>
+      </article>
+    </section>
+
+    <section id="about">
+      <h2>About GRT Online Shopping</h2>
+      <p>Your go-to destination for quality electronics and everyday essentials.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form action="/submit" method="post">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text" required>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GRT Online Shopping</p>
+  </footer>
+</body>
+</html>
