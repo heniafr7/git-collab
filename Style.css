@@ -106,4 +106,71 @@ footer {
   margin-top: 0.25rem;
   color: #FFA500;
 }
+/* Promo Banner Style */
+.promo-banner {
+  background: linear-gradient(135deg, #1b2a4a, #2563eb);
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem;
+}
+
+.promo-banner h2 {
+  color: #FFA500;
+  font-size: 1.8rem;
+}
+
+.promo-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: #FFA500;
+  color: #1b2a4a;
+  padding: 0.6rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Product Grid Style */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.product-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2563eb;
+  margin: 0.5rem 0;
+}
+
+.badge {
+  background-color: #10b981;
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.badge.sale {
+  background-color: #ef4444;
+}
 
