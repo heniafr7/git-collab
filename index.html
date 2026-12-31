@@ -22,19 +22,38 @@
     </nav>
   </header>
 
-  <main>
+    <main>
+    <!-- አዲስ የቅናሽ ማስታወቂያ (Promo Banner) -->
+    <section class="promo-banner">
+      <h2>🔥 ልዩ የበዓል ቅናሽ!</h2>
+      <p>በሁሉም የኤሌክትሮኒክስ ዕቃዎች ላይ እስከ <strong>20% ቅናሽ</strong> አድርገናል።</p>
+      <a href="#products" class="promo-btn">አሁኑኑ ይሸምቱ</a>
+    </section>
+
+    <!-- የዕቃዎች ዝርዝር (Product Grid) -->
     <section id="products">
       <h2>Featured Products</h2>
-      <article>
-        <h3>Wireless Headphones</h3>
-        <p>$59.99</p>
-        <button type="button" class="add-to-cart" data-name="Wireless Headphones">Add to Cart</button>
-      </article>
-      <article>
-        <h3>Smart Watch</h3>
-        <p>$129.99</p>
-        <button type="button" class="add-to-cart" data-name="Smart Watch">Add to Cart</button>
-      </article>
+      <div class="product-grid">
+        <article class="product-card">
+          <span class="badge">New</span>
+          <h3>Wireless Headphones</h3>
+          <p class="price">$59.99</p>
+          <button type="button" class="add-to-cart" data-name="Wireless Headphones">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <span class="badge sale">20% OFF</span>
+          <h3>Smart Watch</h3>
+          <p class="price">$129.99</p>
+          <button type="button" class="add-to-cart" data-name="Smart Watch">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <h3>Bluetooth Speaker</h3>
+          <p class="price">$45.00</p>
+          <button type="button" class="add-to-cart" data-name="Bluetooth Speaker">Add to Cart</button>
+        </article>
+      </div>
     </section>
 
     <section id="about">
@@ -51,6 +70,7 @@
       </form>
     </section>
   </main>
+
 
   <footer>
     <p>&copy; 2026 GRT Online Shopping</p>
