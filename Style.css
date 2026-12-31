@@ -100,3 +100,9 @@ footer {
   color: #666;
   font-size: 0.9rem;
 }
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: normal;
+  margin-top: -0.5rem;
+   color: #FFA500 ;
+}
